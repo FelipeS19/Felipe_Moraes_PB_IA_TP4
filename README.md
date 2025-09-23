@@ -1,0 +1,1 @@
+As comparações estão no notebook, porem, os resultados dizem que a inclusão da feature de clusterização trouxe melhorias discretas nas métricas, mostrando que a estrutura de agrupamento dos dados pode ser útil para a classificação. Os gráficos de comparação destacam as diferenças de desempenho entre os modelos com e sem a feature adicional. 
